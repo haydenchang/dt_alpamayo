@@ -1,0 +1,52 @@
+# Local Codex/session metadata
+.codex
+.agents/
+
+# Python/runtime caches
+.cache/
+**/.cache/
+.uv-cache/
+**/.uv-cache/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local virtual environments
+.venv/
+venv/
+env/
+*_env/
+alpamayo/alpamayo_env/
+alpamayo1.5/a1_5_venv/
+
+# Build artifacts and compiled binaries
+tools/redis/
+*.o
+*.a
+*.d
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Large model/checkpoint artifacts
+*.bin
+*.ckpt
+*.onnx
+*.pt
+*.pth
+*.safetensors
+
+# Datasets and downloaded payloads
+PAI_mini/.cache/
+PAI_mini/camera/
+nuReasoning/.cache/
+nuReasoning/data/
+nuReasoning/data_unzipped/
+
+# Run logs and generated outputs
+slurm_logs/
+analysis_outputs/
+alpamayo_cosmos_rl_job/logs/
+alpamayo_cosmos_rl_job/outputs/
